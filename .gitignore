@@ -16,3 +16,5 @@ Thumbs.db
 
 # Logs
 *.log
+# Large raw files
+data/raw/olist_geolocation_dataset.csv
